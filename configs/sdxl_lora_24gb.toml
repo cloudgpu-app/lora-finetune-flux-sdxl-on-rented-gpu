@@ -1,0 +1,21 @@
+# Reference SDXL 1.0 LoRA profile for 24 GB VRAM GPUs (e.g., RTX 4090 / RTX 3090)
+
+[model]
+pretrained_model_name_or_path = "stabilityai/stable-diffusion-xl-base-1.0"
+weight_dtype = "bf16"
+cache_latents_to_disk = true
+
+[lora]
+network_dim = 32
+network_alpha = 16
+
+[training]
+resolution = 1024
+train_batch_size = 2
+gradient_accumulation_steps = 2
+gradient_checkpointing = true
+optimizer_type = "AdamW8bit"
+learning_rate = 1e-4
+max_train_steps = 1500
+mixed_precision = "bf16"
+output_dir = "./outputs/sdxl-lora-24gb"
