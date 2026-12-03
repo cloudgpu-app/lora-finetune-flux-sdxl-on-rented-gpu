@@ -7,6 +7,7 @@ Estimate VRAM requirements, validate image/caption datasets, and bootstrap repro
 - Rent dedicated GPUs for LoRA fine-tuning: [cloudgpu.app/rent-gpu-for-lora-fine-tuning](https://cloudgpu.app/rent-gpu-for-lora-fine-tuning?utm_source=github&utm_medium=github&utm_campaign=v4)
 - Popular card tiers: [RTX 4090 (24 GB)](https://cloudgpu.app/rent-rtx-4090?utm_source=github&utm_medium=github&utm_campaign=v4) · [RTX 4090 48GB](https://cloudgpu.app/rent-rtx-4090-48gb?utm_source=github&utm_medium=github&utm_campaign=v4) · [L40S (48 GB)](https://cloudgpu.app/rent-l40s?utm_source=github&utm_medium=github&utm_campaign=v4)
 - Billing & live availability: per-minute billing (1-minute minimum, stops when destroyed) — see current pricing on [/pricing](https://cloudgpu.app/pricing?utm_source=github&utm_medium=github&utm_campaign=v4) and live stock on [/deploy](https://cloudgpu.app/deploy?utm_source=github&utm_medium=github&utm_campaign=v4).
+- Also planning LLM LoRA / QLoRA / full fine-tuning? Check exact memory requirements across 100 open-weight models in the [CloudGPU GPU VRAM Calculator](https://cloudgpu.app/gpu-vram-calculator?utm_source=github&utm_medium=github&utm_campaign=v4) (e.g. [Llama 3.3 70B](https://cloudgpu.app/vram/llama-3-3-70b?utm_source=github&utm_medium=github&utm_campaign=v4), [Qwen3 32B](https://cloudgpu.app/vram/qwen3-32b?utm_source=github&utm_medium=github&utm_campaign=v4)).
 
 ## Quickstart
 
